@@ -1,5 +1,3 @@
-# Self-Hosting
-
 We strongly advice against self-hosting Kazwire as the site files are extremely large and the site gets constant updates and bug fixes that you will need to stay up-to-date on if you host yourself. If you still want to host the site however here are some ways to do it.
 
 ## Docker (currently the only one supported)
