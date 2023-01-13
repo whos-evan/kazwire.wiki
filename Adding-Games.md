@@ -42,7 +42,7 @@ Example of the formatting
 
 `emulator`: Can either be ruffle or emulatorjs. If it is ruffle then there only needs to be the `swf` file in `/static/game/[id-of-game]/[id-of-game].swf` otherwise the necessary files (`index.html`, etc.) must be included in the `/static/game/[id-of-game]` folder.
 
-### Other information:
+### Folder Layout and Images
 
 - If the game has static assets (i.e. it isn't proxied) then the necessary files must be placed in the `/static/game/[id-of-game]` folder along with an `index.html` file.
 - An image must be placed in the `./static/game/img` directory that matches the image provided in the JSON file (usually `id-of-game.png`).
