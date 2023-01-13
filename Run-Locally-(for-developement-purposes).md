@@ -1,4 +1,3 @@
-The proxy part of Kazwire will not work if you only do the following steps. (Support for that is coming soon!)
 Install Node.js and NPM
 Clone the repository with
 
