@@ -24,6 +24,11 @@ DRY_RUN=1 sudo sh ./get-docker.sh
 - Follow the instructions that the script provides.
 - Have fun using your new proxy/games site!
 
+### Auto-Install Script
+If you are using Ubuntu server and are comfortable using an auto-install script then you can use `auto-install.sh`.
+
+Just run `sudo bash auto-install.sh` and follow the prompts given.
+
 ### Notes
 
 To update the website you need to do the following:
